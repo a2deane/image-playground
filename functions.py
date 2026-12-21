@@ -1,6 +1,10 @@
-from PIL import Image, ImageMath
-from pprint import pprint
+from PIL import Image
 
+'''
+encode_image(filename)     encodes the image into an RGB matrix (list object type, technically)
+
+decode_image(matrix, width, height, filename)        decodes the RGB image matrix and creates a .JPG file with the dimensions specified
+'''
 
 
 def encode_image(file):
@@ -40,6 +44,8 @@ def decode_image(data, width, height, name):
     print('Image decoded successfully!')
 
 
-data = encode_image('large.jpg')
+data = encode_image('bean.jpg')
+
+print(data)
 
 #decode_image(data, len(data),len(data[0]),'asd')
